@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 7: Noun Clause Mastery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap');
+        body { font-family: 'Lexend', sans-serif; }
+        .highlight-noun-clause { background-color: #f3e8ff; border-bottom: 2px solid #a855f7; padding: 0 4px; border-radius: 4px; color: #7e22ce; font-weight: 600; }
+        .underline-starter { border-bottom: 3px double #9333ea; padding-bottom: 1px; font-weight: 700; }
+        .fade-in { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .tab-active { background-color: #9333ea; color: white; transform: scale(1.05); box-shadow: 0 10px 15px -3px rgba(147, 51, 234, 0.3); }
+    </style>
+</head>
+<body class="bg-purple-50 min-h-screen text-slate-800 pb-12">
+
+    <div class="max-w-4xl mx-auto px-4 py-8">
+        <!-- Header -->
+        <header class="text-center mb-8">
+            <div class="inline-block bg-white px-4 py-1 rounded-full text-purple-600 font-bold text-sm mb-2 shadow-sm border border-purple-100 uppercase tracking-widest">Lesson 7.46: Grammar Lab</div>
+            <h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-2">Noun Clauses</h1>
+            <p class="text-lg text-slate-500 font-medium">When a whole clause acts like a single noun!</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="flex justify-center mb-10 gap-3">
+            <button id="lessonBtn" onclick="showTab('lesson')" class="tab-active px-8 py-3 rounded-2xl font-bold transition-all">The Lesson</button>
+            <button id="quizBtn" onclick="showTab('quiz')" class="px-8 py-3 rounded-2xl font-bold transition-all bg-white text-purple-600 hover:bg-purple-50 border border-purple-200">Mastery Quiz</button>
+        </nav>
+
+        <!-- LESSON CONTENT -->
+        <div id="lessonTab" class="fade-in space-y-8">
+            
+            <!-- Section 1: Review -->
+            <section class="bg-white p-6 md:p-10 rounded-3xl shadow-sm border border-slate-200">
+                <h2 class="text-2xl font-bold text-purple-600 mb-4 flex items-center">
+                    <span class="mr-3 bg-purple-100 p-2 rounded-lg">1️⃣</span> What is a Clause?
+                </h2>
+                <p class="text-lg mb-6 leading-relaxed">
+                    Remember: A <strong>clause</strong> is a group of words that contains both a <span class="text-blue-600 font-bold">Subject</span> and a <span class="text-purple-600 font-bold">Verb</span>.
+                </p>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="p-4 bg-slate-50 rounded-2xl border-2 border-dashed border-slate-200">
+                        <p class="text-xs font-bold text-slate-400 uppercase mb-2">A Phrase (Missing a Verb)</p>
+                        <p class="text-xl font-medium">"The prize money"</p>
+                    </div>
+                    <div class="p-4 bg-purple-50 rounded-2xl border-2 border-purple-200">
+                        <p class="text-xs font-bold text-purple-400 uppercase mb-2">A Clause (Subject + Verb)</p>
+                        <p class="text-xl font-medium">"...<span class="text-blue-600 underline">whoever</span> <span class="text-purple-600">wins</span> the prize."</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Intro to Noun Clauses -->
+            <section class="bg-white p-6 md:p-10 rounded-3xl shadow-sm border border-slate-200">
+                <h2 class="text-2xl font-bold text-indigo-600 mb-4 flex items-center">
+                    <span class="mr-3 bg-indigo-100 p-2 rounded-lg">2️⃣</span> What is a Noun Clause?
+                </h2>
+                <p class="text-lg mb-6 leading-relaxed">
+                    A <strong>Noun Clause</strong> is a subordinate clause that does the job of a noun. It can be the <span class="font-bold">Subject</span> of a sentence or the <span class="font-bold">Object</span>.
+                </p>
+                
+                <div class="p-6 bg-slate-50 rounded-2xl mb-6">
+                    <h3 class="font-bold text-slate-500 text-xs mb-3 uppercase tracking-widest">Common Starter Words</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">that</span>
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">what</span>
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">whatever</span>
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">who</span>
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">whoever</span>
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">how</span>
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">if</span>
+                        <span class="px-3 py-1 bg-white border border-slate-200 rounded-lg font-bold text-indigo-600">whether</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: The Secret Trick -->
+            <section class="bg-purple-600 text-white p-6 md:p-10 rounded-3xl shadow-xl">
+                <h2 class="text-2xl font-bold mb-4 flex items-center">
+                    <span class="mr-3 bg-white text-purple-600 h-8 w-8 rounded-full flex items-center justify-center">💡</span> The "Noun Swap" Trick
+                </h2>
+                <p class="text-lg mb-6">If you think a clause is a <strong>Noun Clause</strong>, try replacing the whole clause with the words <span class="text-yellow-300 font-bold underline">"Someone"</span> or <span class="text-yellow-300 font-bold underline">"Something."</span></p>
+                
+                <div class="space-y-6">
+                    <div class="bg-purple-700 p-4 rounded-xl">
+                        <p class="text-sm font-bold opacity-75 uppercase mb-1">Sentence</p>
+                        <p class="text-xl">"I know <span class="bg-white text-purple-700 px-2 rounded">what you did last summer</span>."</p>
+                        <p class="text-sm mt-3 font-bold text-yellow-300">Swap: "I know <span class="underline">something</span>." (It works!)</p>
+                    </div>
+                    <div class="bg-purple-700 p-4 rounded-xl">
+                        <p class="text-sm font-bold opacity-75 uppercase mb-1">Sentence</p>
+                        <p class="text-xl">"<span class="bg-white text-purple-700 px-2 rounded">Whoever wins</span> gets a trophy."</p>
+                        <p class="text-sm mt-3 font-bold text-yellow-300">Swap: "<span class="underline">Someone</span> gets a trophy." (It works!)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Functions -->
+            <section class="bg-white p-6 md:p-10 rounded-3xl shadow-sm border border-slate-200">
+                <h2 class="text-2xl font-bold text-slate-800 mb-6">How Noun Clauses Function</h2>
+                <div class="space-y-4">
+                    <div class="flex items-start p-4 bg-slate-50 rounded-2xl">
+                        <div class="bg-purple-100 text-purple-600 font-bold px-3 py-1 rounded-lg mr-4 mt-1">SUBJ</div>
+                        <div>
+                            <p class="font-bold">As a Subject</p>
+                            <p class="italic text-slate-600">"<span class="highlight-noun-clause">Whether it rains</span> depends on the clouds."</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start p-4 bg-slate-50 rounded-2xl">
+                        <div class="bg-indigo-100 text-indigo-600 font-bold px-3 py-1 rounded-lg mr-4 mt-1">OBJ</div>
+                        <div>
+                            <p class="font-bold">As a Direct Object</p>
+                            <p class="italic text-slate-600">"The teacher knows <span class="highlight-noun-clause">that you studied</span>."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- QUIZ CONTENT -->
+        <div id="quizTab" class="hidden fade-in space-y-6">
+            <div id="quiz-container" class="bg-white p-6 md:p-10 rounded-3xl shadow-sm border border-slate-200">
+                
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="text-xl font-bold">Noun Clause Challenge</h2>
+                    <span id="quiz-progress" class="text-purple-600 font-bold">Question 1/15</span>
+                </div>
+                <div class="w-full bg-slate-100 h-2 rounded-full mb-8 overflow-hidden">
+                    <div id="progress-bar" class="bg-purple-500 h-2 transition-all duration-300" style="width: 6.6%"></div>
+                </div>
+
+                <div id="question-area" class="mb-10">
+                    <div id="q-label" class="inline-block px-3 py-1 bg-slate-100 text-slate-500 text-xs font-bold rounded-full mb-4 uppercase tracking-widest">Question</div>
+                    <p id="q-text" class="text-2xl font-semibold leading-snug text-slate-800 mb-8"></p>
+                    <div id="options-container" class="grid grid-cols-1 gap-3"></div>
+                </div>
+
+                <div id="feedback" class="hidden p-6 rounded-2xl mb-6">
+                    <p id="feedback-status" class="font-bold text-lg"></p>
+                    <p id="feedback-expl" class="text-slate-700 mt-2"></p>
+                </div>
+
+                <button id="next-btn" onclick="nextQuestion()" class="hidden w-full bg-slate-900 text-white py-5 rounded-2xl font-bold text-lg hover:bg-slate-800 transition-all">Next &rarr;</button>
+            </div>
+
+            <!-- Results -->
+            <div id="results-view" class="hidden bg-white p-12 rounded-3xl shadow-sm border border-slate-200 text-center">
+                <div class="text-6xl mb-6">🧠</div>
+                <h2 class="text-3xl font-bold mb-2">Mastery Unlocked!</h2>
+                <p class="text-slate-500 mb-8">You now understand Noun Clauses like a pro.</p>
+                <div class="text-6xl font-black text-purple-600 mb-10" id="final-score">0 / 15</div>
+                <button onclick="resetQuiz()" class="bg-slate-900 text-white px-12 py-4 rounded-full font-bold hover:shadow-lg transition-all">Start Over</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const questions = [
+            {
+                text: 'Identify the noun clause in: "<span class="text-purple-600">Whoever left the door open</span> should close it."',
+                options: ["Whoever left the door open", "the door open", "should close it", "it"],
+                answer: 0,
+                expl: "This whole clause acts as the subject of the sentence. Try swapping it: 'Someone should close it.'"
+            },
+            {
+                text: 'In the sentence "I wonder <span class="text-purple-600">why she is late</span>," what is the function of the noun clause?',
+                options: ["Subject", "Direct Object", "Adjective", "Adverb"],
+                answer: 1,
+                expl: "It follows the verb 'wonder' and tells us *what* I am wondering. I wonder 'something'."
+            },
+            {
+                text: 'Choose the correct starter word: "____ wins the lottery will be very lucky."',
+                options: ["That", "Which", "Whoever", "When"],
+                answer: 2,
+                expl: "'Whoever' refers to the person who wins the lottery."
+            },
+            {
+                text: 'True or False: A Noun Clause can stand alone as a complete sentence.',
+                options: ["True", "False"],
+                answer: 1,
+                expl: "False! It is a subordinate clause; it depends on the rest of the sentence."
+            },
+            {
+                text: 'What is the noun clause: "The principal told me <span class="text-purple-600">that the assembly was canceled</span>."',
+                options: ["The principal told me", "that the assembly was canceled", "was canceled", "the assembly"],
+                answer: 1,
+                expl: "This clause acts as the direct object of the verb 'told'."
+            },
+            {
+                text: 'Which starter word is used to show a choice between two things?',
+                options: ["Whether", "How", "That", "Who"],
+                answer: 0,
+                expl: "'Whether' usually indicates a choice (e.g., whether to go or stay)."
+            },
+            {
+                text: 'Identify the function: "<span class="text-purple-600">How the magician did the trick</span> is a mystery."',
+                options: ["Direct Object", "Subject", "Predicate Nominative", "Verb"],
+                answer: 1,
+                expl: "The clause is the very first thing in the sentence and acts as the subject."
+            },
+            {
+                text: 'Can you swap this clause? "I don\'t know <span class="text-purple-600">where we are going</span>."',
+                options: ["I don't know SOMEONE.", "I don't know SOMETHING.", "I don't know THEN.", "I don't know THERE."],
+                answer: 1,
+                expl: "Yes! 'I don't know something.' This proves it is a noun clause."
+            },
+            {
+                text: 'Find the starter word: "Give the extra ticket to <span class="underline">whomever</span> you choose."',
+                options: ["Give", "Ticket", "Whomever", "Choose"],
+                answer: 2,
+                expl: "'Whomever' starts the noun clause which is the object of the preposition 'to'."
+            },
+            {
+                text: 'In "The news <span class="text-purple-600">that he resigned</span> surprised us," is the highlighted part a noun clause?',
+                options: ["Yes", "No"],
+                answer: 0,
+                expl: "Yes, it tells us specifically what the news was."
+            },
+            {
+                text: 'What is the verb inside this clause: "That he <span class="text-blue-600 font-bold">arrived</span> safely was a relief."',
+                options: ["He", "Arrived", "Safely", "Was"],
+                answer: 1,
+                expl: "'Arrived' is the action taking place inside the noun clause."
+            },
+            {
+                text: 'Complete the sentence: "We should decide ____ path to take."',
+                options: ["whichever", "that", "how", "why"],
+                answer: 0,
+                expl: "'Whichever' acts as a choice for the noun 'path'."
+            },
+            {
+                text: 'Identify the clause: "Do you know <span class="text-purple-600">if the library is open</span>?"',
+                options: ["Do you know", "if the library is open", "is open", "the library"],
+                answer: 1,
+                expl: "The clause starts with 'if' and is the object of 'know'."
+            },
+            {
+                text: 'What is the function of the clause in: "Your grade depends on <span class="text-purple-600">how hard you work</span>."',
+                options: ["Subject", "Direct Object", "Object of a Preposition", "Predicate Nominative"],
+                answer: 2,
+                expl: "It follows the preposition 'on', making it the object of that preposition."
+            },
+            {
+                text: 'True or False: Adjective clauses DESCRIBE nouns, but Noun clauses BECOME nouns.',
+                options: ["True", "False"],
+                answer: 0,
+                expl: "Exactly! Adjective clauses are extra detail, but Noun clauses are essential parts like subjects/objects."
+            }
+        ];
+
+        let currentIdx = 0;
+        let score = 0;
+        let isAnswered = false;
+
+        function showTab(tab) {
+            const lessonBtn = document.getElementById('lessonBtn');
+            const quizBtn = document.getElementById('quizBtn');
+            const lessonTab = document.getElementById('lessonTab');
+            const quizTab = document.getElementById('quizTab');
+
+            if (tab === 'lesson') {
+                lessonTab.classList.remove('hidden');
+                quizTab.classList.add('hidden');
+                lessonBtn.className = "tab-active px-8 py-3 rounded-2xl font-bold transition-all";
+                quizBtn.className = "px-8 py-3 rounded-2xl font-bold transition-all bg-white text-purple-600 hover:bg-purple-50 border border-purple-200";
+            } else {
+                quizTab.classList.remove('hidden');
+                lessonTab.classList.add('hidden');
+                quizBtn.className = "tab-active px-8 py-3 rounded-2xl font-bold transition-all";
+                lessonBtn.className = "px-8 py-3 rounded-2xl font-bold transition-all bg-white text-purple-600 hover:bg-purple-50 border border-purple-200";
+                loadQuestion();
+            }
+        }
+
+        function loadQuestion() {
+            isAnswered = false;
+            const q = questions[currentIdx];
+            document.getElementById('q-text').innerHTML = q.text;
+            document.getElementById('quiz-progress').innerText = `Question ${currentIdx + 1}/${questions.length}`;
+            document.getElementById('progress-bar').style.width = `${((currentIdx + 1) / questions.length) * 100}%`;
+            
+            const container = document.getElementById('options-container');
+            container.innerHTML = '';
+            
+            q.options.forEach((opt, i) => {
+                const btn = document.createElement('button');
+                btn.className = "opt-btn w-full text-left p-5 rounded-2xl border-2 border-slate-100 bg-slate-50 hover:bg-white hover:border-purple-400 transition-all font-semibold text-lg";
+                btn.innerText = opt;
+                btn.onclick = () => selectOption(i);
+                container.appendChild(btn);
+            });
+
+            document.getElementById('feedback').classList.add('hidden');
+            document.getElementById('next-btn').classList.add('hidden');
+        }
+
+        function selectOption(idx) {
+            if (isAnswered) return;
+            isAnswered = true;
+
+            const q = questions[currentIdx];
+            const feedback = document.getElementById('feedback');
+            const status = document.getElementById('feedback-status');
+            const expl = document.getElementById('feedback-expl');
+            const btns = document.querySelectorAll('.opt-btn');
+
+            if (idx === q.answer) {
+                score++;
+                status.innerText = "Correct! 🌟";
+                status.className = "font-bold text-lg text-emerald-600";
+                feedback.className = "p-6 rounded-2xl mb-6 bg-emerald-50 border border-emerald-200";
+                btns[idx].classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-800');
+            } else {
+                status.innerText = "Try again!";
+                status.className = "font-bold text-lg text-purple-600";
+                feedback.className = "p-6 rounded-2xl mb-6 bg-purple-50 border border-purple-200";
+                btns[idx].classList.add('border-purple-500', 'bg-purple-50', 'text-purple-800');
+                btns[q.answer].classList.add('border-emerald-500', 'bg-emerald-50');
+            }
+
+            expl.innerText = q.expl;
+            feedback.classList.remove('hidden');
+            document.getElementById('next-btn').classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            currentIdx++;
+            if (currentIdx < questions.length) {
+                loadQuestion();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            document.getElementById('quiz-container').classList.add('hidden');
+            document.getElementById('results-view').classList.remove('hidden');
+            document.getElementById('final-score').innerText = `${score} / ${questions.length}`;
+        }
+
+        function resetQuiz() {
+            currentIdx = 0;
+            score = 0;
+            document.getElementById('quiz-container').classList.remove('hidden');
+            document.getElementById('results-view').classList.add('hidden');
+            loadQuestion();
+        }
+
+        window.onload = () => showTab('lesson');
+    </script>
+</body>
+</html>
